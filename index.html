@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>華語・備課研究室</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background: #f7f5ef;
+    color: #25483f;
+}
+
+header {
+    background: #25483f;
+    color: white;
+    padding: 25px 8%;
+}
+
+header h2 {
+    margin: 0 0 8px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin: 0;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #ceddd3;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 25px;
+}
+
+.intro {
+    margin-bottom: 40px;
+}
+
+.intro small {
+    letter-spacing: 3px;
+    color: #718578;
+}
+
+.intro h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 18px 0;
+}
+
+.intro p {
+    color: #647269;
+    line-height: 1.8;
+}
+
+.tools {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e1e5dc;
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.25s;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px #25483f15;
+}
+
+.number {
+    font-size: 13px;
+    color: #8d9c91;
+    letter-spacing: 2px;
+}
+
+.card h2 {
+    font-size: 21px;
+    margin: 18px 0 10px;
+}
+
+.card p {
+    color: #647269;
+    font-size: 14px;
+    line-height: 1.8;
+    flex: 1;
+}
+
+.card a {
+    display: block;
+    background: #25483f;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.card a:hover {
+    background: #426b5d;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #718578;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>華語・備課研究室</h2>
+    <p>MANDARIN TEACHING LAB</p>
+</header>
+
+<main>
+
+<section class="intro">
+    <small>TEACHING TOOLKIT / 01—08</small>
+    <h1>讓備課，成為一種創造。</h1>
+    <p>
+        從生詞、語法到課堂活動，
+        打造更有效率的華語教學日常。
+        整合八項教學工具，陪伴教師完成每一次備課。
+    </p>
+</section>
+
+<section class="tools">
+
+    <article class="card">
+        <span class="number">TOOL 01</span>
+        <h2>生詞簡報提示詞生成器</h2>
+        <p>快速整理生詞、詞性、詞義與例句，生成適合華語教學的簡報提示詞。</p>
+        <a href="vocabulary.html">進入工具</a>
+    </article>
+
+    <article class="card">
+        <span class="number">TOOL 02</span>
+        <h2>語法簡報提示詞生成器</h2>
+        <p>設計語法說明、句型結構、情境例句與課堂練習。</p>
+        <a href="grammar.html">進入工具</a>
+    </article>
+
+    <article class="card">
+        <span class="number">TOOL 03</span>
+        <h2>生詞視覺素材生成器</h2>
+        <p>將抽象或具體的生詞轉化為圖像與影片教學素材。</p>
+        <a href="visual.html">進入工具</a>
+    </article>
+
+    <article class="card">
+        <span class="number">TOOL 04</span>
+        <h2>教材比對與分級資源</h2>
+        <p>整合華語詞彙分級與教材查詢資源，協助教師選擇合適的教材。</p>
+        <a href="textbook.html">進入工具</a>
+    </article>
+
+    <article class="card">
+        <span class="number">TOOL 05</span>
+        <h2>Information Gap 工作單</h2>
+        <p>設計學生 A 與學生 B 的資訊差工作單，促進真實口語互動。</p>
+        <a href="#" onclick="return pending()">進入工具</a>
+    </article>
+
+    <article class="card">
+        <span class="number">TOOL 06</span>
+        <h2>情境會話生成器</h2>
+        <p>依照學習程度與生活情境，設計華語會話練習。</p>
+        <a href="#" onclick="return pending()">進入工具</a>
+    </article>
+
+    <article class="card">
+        <span class="number">TOOL 07</span>
+        <h2>課堂測驗生成器</h2>
+        <p>製作生詞、語法、填空與選擇題等課堂評量活動。</p>
+        <a href="#" onclick="return pending()">進入工具</a>
+    </article>
+
+    <article class="card">
+        <span class="number">TOOL 08</span>
+        <h2>學習單生成器</h2>
+        <p>依據教學主題與學習目標，設計課堂練習及回家作業。</p>
+        <a href="#" onclick="return pending()">進入工具</a>
+    </article>
+
+</section>
+</main>
+
+<footer>
+    MANDARIN TEACHING LAB | 華語備課研究室
+</footer>
+
+<script>
+function pending() {
+    alert("此工具尚在建置中，敬請期待。");
+    return false;
+}
+</script>
+
+</body>
+</html>
